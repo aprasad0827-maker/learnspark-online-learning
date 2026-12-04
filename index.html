@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LearnSpark - Online Learning Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- HEADER + NAV -->
+  <header class="site-header">
+    <a class="brand" href="#top">
+      <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+        <circle cx="16" cy="16" r="16" fill="#fbbf24"/>
+        <path d="M16 6l3 7h7l-5.5 4.5L22 25l-6-4-6 4 1.5-7.5L6 13h7z" fill="#0f2a3d"/>
+      </svg>
+      <span>LearnSpark</span>
+    </a>
+    <button class="nav-toggle" aria-label="Open or close the menu" aria-expanded="false" aria-controls="menu">&#9776;</button>
+    <nav id="menu" class="nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div>
+        <h1>Learn a new skill, one small lesson at a time</h1>
+        <p>Short video lessons, practice tasks and friendly mentors for complete beginners.</p>
+        <a class="btn" href="#contact">Start learning free</a>
+      </div>
+      <img src="images/hero.svg" alt="Student studying on a laptop next to a stack of books">
+    </section>
+
+    <!-- COURSES + FILTER SIDEBAR -->
+    <section id="courses" class="section">
+      <h2>Popular courses</h2>
+      <div class="courses-layout">
+        <aside class="filters" aria-label="Course filters">
+          <fieldset>
+            <legend>Level</legend>
+            <label><input type="checkbox" checked> Beginner</label>
+            <label><input type="checkbox"> Intermediate</label>
+            <label><input type="checkbox"> Advanced</label>
+          </fieldset>
+        </aside>
+
+        <div class="grid">
+          <article class="card">
+            <span class="emoji" aria-hidden="true">🐍</span>
+            <h3>Python for Beginners</h3>
+            <p>Variables, loops and functions with simple examples.</p>
+            <p class="meta">Beginner, 20 lessons, $19</p>
+          </article>
+          <article class="card">
+            <span class="emoji" aria-hidden="true">🌐</span>
+            <h3>HTML and CSS Basics</h3>
+            <p>Build and style your first web page from scratch.</p>
+            <p class="meta">Beginner, 15 lessons, $15</p>
+          </article>
+          <article class="card">
+            <span class="emoji" aria-hidden="true">📐</span>
+            <h3>Maths for Machine Learning</h3>
+            <p>Matrices, probability and variance, step by step.</p>
+            <p class="meta">Intermediate, 18 lessons, $25</p>
+          </article>
+          <article class="card">
+            <span class="emoji" aria-hidden="true">📊</span>
+            <h3>Data Analysis with Excel</h3>
+            <p>Clean data, make charts and spot patterns.</p>
+            <p class="meta">Beginner, 12 lessons, $12</p>
+          </article>
+          <article class="card">
+            <span class="emoji" aria-hidden="true">🤖</span>
+            <h3>Intro to AI</h3>
+            <p>What AI is, how it learns and where it is used.</p>
+            <p class="meta">Beginner, 10 lessons, $18</p>
+          </article>
+          <article class="card">
+            <span class="emoji" aria-hidden="true">💡</span>
+            <h3>Git and GitHub</h3>
+            <p>Save your work and share projects with others.</p>
+            <p class="meta">Intermediate, 8 lessons, $10</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" class="section alt">
+      <h2>Simple pricing</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Free</h3>
+          <p class="price">$0</p>
+          <ul><li>3 starter courses</li><li>Community forum</li></ul>
+        </article>
+        <article class="card featured">
+          <h3>Pro</h3>
+          <p class="price">$19<small>/month</small></p>
+          <ul><li>All courses</li><li>Certificates</li><li>Mentor chat</li></ul>
+        </article>
+        <article class="card">
+          <h3>Team</h3>
+          <p class="price">$49<small>/month</small></p>
+          <ul><li>Up to 10 learners</li><li>Progress reports</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="reviews" class="section">
+      <h2>What learners say</h2>
+      <div class="grid">
+        <article class="card">
+          <blockquote>I was scared of coding. The small lessons made it easy.</blockquote>
+          <p class="meta">Riya, first-year student</p>
+        </article>
+        <article class="card">
+          <blockquote>The practice questions helped me pass my exam.</blockquote>
+          <p class="meta">Aman, college student</p>
+        </article>
+        <article class="card">
+          <blockquote>Mentors reply fast and explain things simply.</blockquote>
+          <p class="meta">Sara, self-learner</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT FORM -->
+    <section id="contact" class="section alt">
+      <h2>Sign up or ask a question</h2>
+      <form class="form" action="#" method="post">
+        <div>
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+        <div>
+          <label for="course">Course you like</label>
+          <select id="course" name="course">
+            <option>Python for Beginners</option>
+            <option>HTML and CSS Basics</option>
+            <option>Intro to AI</option>
+          </select>
+        </div>
+        <div>
+          <label for="msg">Message</label>
+          <textarea id="msg" name="msg" rows="4" placeholder="Tell us what you want to learn" required></textarea>
+        </div>
+        <button class="btn" type="submit">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>&copy; 2026 LearnSpark. All rights reserved.</p>
+    <p><a href="mailto:hello@learnspark.example">hello@learnspark.example</a></p>
+    <div class="socials">
+      <a href="#" aria-label="LearnSpark on YouTube">
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="#fff"/><path d="M10 9l5 3-5 3z" fill="#0f2a3d"/></svg>
+      </a>
+      <a href="#" aria-label="LearnSpark on Instagram">
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="#fff" stroke-width="2"/></svg>
+      </a>
+      <a href="#" aria-label="Email LearnSpark">
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2" fill="none" stroke="#fff" stroke-width="2"/><path d="M3 7l9 7 9-7" fill="none" stroke="#fff" stroke-width="2"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
